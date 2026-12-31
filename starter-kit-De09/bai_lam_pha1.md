@@ -1,11 +1,11 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
-- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
+- **Họ tên:** Phạm Danh Quốc Anh
+- **Lớp:** CNTT4
+- **Link repository:** https://github.com/quocanh04-spid/HN-K26-CNTT4_GDWeb_H01_made1
+- **Hệ điều hành (Windows/macOS):** Window
+- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**Chrome
 
 > Pha 1 chấm trực tiếp trên các file trong thư mục khoanhkhac. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 

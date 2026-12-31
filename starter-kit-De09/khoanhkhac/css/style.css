@@ -277,16 +277,20 @@ tfoot td {
   font-weight: 700;
 }
 
+
 /* ===== Mục 4.7: Responsive mobile-first ===== */
 
-/* Ảnh co giãn theo khung chứa */
-
+/* Ảnh co giãn */
 img {
   max-width: 100%;
   height: auto;
 }
 
 /* Điện thoại: dưới 768px */
+.header-inner {
+  flex-direction: column;
+  align-items: center;
+}
 
 .card {
   flex-basis: 100%;
@@ -314,15 +318,18 @@ img {
 }
 
 /* Máy tính bảng: từ 768px */
-
 @media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
 
   .card {
-    flex-basis: 31%;
+    flex-basis: calc((100% - 1.25rem) / 2);
   }
 
   .card.featured {
-    flex-basis: 31%;
+    flex-basis: calc((100% - 1.25rem) / 2);
   }
 
   .hero {
@@ -333,13 +340,10 @@ img {
   .hero img {
     width: 45%;
   }
-
 }
 
 /* Máy tính: từ 1024px */
-
 @media (min-width: 1024px) {
-
   .footer-inner {
     flex-direction: row;
   }
@@ -347,5 +351,15 @@ img {
   .footer-col {
     flex-basis: 48%;
   }
+}
 
+/* Màn hình rộng: từ 1200px */
+@media (min-width: 1200px) {
+  .card {
+    flex-basis: calc((100% - 2.5rem) / 3);
+  }
+
+  .card.featured {
+    flex-basis: calc((100% - 2.5rem) / 3);
+  }
 }
